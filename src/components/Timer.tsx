@@ -20,9 +20,10 @@ export default function Timer({durationSeconds, onEnd}: TimerProps) {
     useEffect(() => {
         const endsAt = Date.now() + durationSeconds * 1000;
         const id = setInterval(() => {
-            const remaining = Date.now() >= endsAt ? 0 : Math.ceil((endsAt - Date.now()) / 1000);
+            const currentTime = Date.now();
+            const remaining = currentTime >= endsAt ? 0 : Math.ceil((endsAt - currentTime) / 1000);
             setRemainingSeconds(remaining);
-            if (Date.now() >= endsAt) {
+            if (currentTime >= endsAt) {
                 clearInterval(id);
                 handleEnd();
             }
