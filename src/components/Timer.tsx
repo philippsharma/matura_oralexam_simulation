@@ -6,6 +6,11 @@ type TimerProps = {
 };
 
 
+function formatTime(totalSeconds: number): string {
+    const minutes = Math.floor(totalSeconds / 60);
+    const seconds = totalSeconds % 60;
+    return `${minutes}:${String(seconds).padStart(2, "0")}`;
+}
 
 export default function Timer({durationSeconds, onEnd}: TimerProps) {
     const [remainingSeconds, setRemainingSeconds] = useState(durationSeconds);
@@ -27,6 +32,6 @@ export default function Timer({durationSeconds, onEnd}: TimerProps) {
     }, [durationSeconds]);
     return (
         <div>
-            {remainingSeconds} seconds remaining
+            {formatTime(remainingSeconds)}
         </div>
     )}
