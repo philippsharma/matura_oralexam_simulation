@@ -17,12 +17,14 @@ type ExamProps = {
 
 type ExamStage = "idle" | "preparation" | "exam" | "finished"
 
+const PREPARATION_SECONDS = 10
+
 export default function Exam({code, setErrorReason}: ExamProps) {
 
   const [stage, setStage] = useState<ExamStage>("idle")
   const [excerpt, setExcerpt] = useState<Excerpt | null>(null)
+  const [preparationTimeUp, setPreparationTimeUp] = useState(false)
   const [currentWork] = useState<LiteratureWork>(() => normalizeWork(lavare)) //later choosable work, but now lavare
-  const PREPARATION_SECONDS = 15 * 60
  
 
   function startPreparation(): void {
@@ -35,7 +37,11 @@ export default function Exam({code, setErrorReason}: ExamProps) {
       {stage === "idle" && <button onClick={startPreparation}>Start preparation</button>}
       {excerpt && (
         <>
-          {stage === "preparation" && <Timer durationSeconds={PREPARATION_SECONDS} onEnd={() => setStage("exam")}/>}
+          {stage === "preparation" && (
+            preparationTimeUp
+              ? <p>Temps de préparation écoulé – commencez l'examen.</p>
+              : <Timer durationSeconds={PREPARATION_SECONDS} onEnd={() => setPreparationTimeUp(true)}/>
+          )}
           {(stage === "preparation" || stage === "exam") && (
             <>
               <Agent code={code} setErrorReason={setErrorReason} setStage={setStage} examContext={buildExamContext(currentWork, excerpt)}/>
