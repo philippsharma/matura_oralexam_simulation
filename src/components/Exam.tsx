@@ -8,6 +8,7 @@ import {lavare} from "../literature/lavare.ts"
 import {normalizeWork, getRandomExcerpt, buildExamContext} from "../literature/literatureHelpers.ts"
 
 import type { TokenFailureReason} from "../api/getToken.ts"
+import Timer from "./Timer.tsx"
 
 type ExamProps = {
   code: string;
@@ -21,7 +22,7 @@ export default function Exam({code, setErrorReason}: ExamProps) {
   const [stage, setStage] = useState<ExamStage>("idle")
   const [excerpt, setExcerpt] = useState<Excerpt | null>(null)
   const [currentWork] = useState<LiteratureWork>(() => normalizeWork(lavare)) //later choosable work, but now lavare
-
+  const PREPARATION_SECONDS = 15 * 60
  
 
   function startPreparation(): void {
@@ -34,6 +35,7 @@ export default function Exam({code, setErrorReason}: ExamProps) {
       {stage === "idle" && <button onClick={startPreparation}>Start preparation</button>}
       {excerpt && (
         <>
+          {stage === "preparation" && <Timer durationSeconds={PREPARATION_SECONDS} onEnd={() => setStage("exam")}/>}
           {(stage === "preparation" || stage === "exam") && (
             <>
               <Agent code={code} setErrorReason={setErrorReason} setStage={setStage} examContext={buildExamContext(currentWork, excerpt)}/>

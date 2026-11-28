@@ -40,7 +40,7 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
   }
   else {
     return <button onClick={start}>
-      Start
+      Start 
     </button>
   }
 } 
