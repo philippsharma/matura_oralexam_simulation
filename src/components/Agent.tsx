@@ -27,15 +27,15 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
 
   const timeAlerts = [
     {
-      atSecondsLeft: 10 * 60,
+      atSecondsLeft: 14 * 60,
       onReach: () => sendContextualUpdate(`Il reste environ 10 minutes d'examen. La phase 3 devrait être en cours.`)
     },
     {
-      atSecondsLeft: 5 * 60,
+      atSecondsLeft: 13 * 60,
       onReach: () => sendContextualUpdate(`Il reste environ 5 minutes. Si ce n'est pas encore fait, passe aux questions sur l'œuvre entière (phase 4).`)
     },
     {
-      atSecondsLeft: 60,
+      atSecondsLeft: 10 * 60,
       onReach: () => sendContextualUpdate(`Il reste environ 1 minute. Termine la question en cours, puis remercie l'élève et annonce la fin de l'examen.`)
     },
   ]
