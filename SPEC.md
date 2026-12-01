@@ -8,10 +8,10 @@ A simulator of the matura oral examination in French for people with German as f
 Features: Must have
 
 - Live Call interaction with agent, with automatic turn taking -> working microphone connection, audio processing and audio output is needed -> WORKS ✓
-- Excerpt is randomly chosen and displayed -> Excerpts need to be stored
+- Excerpt is randomly chosen and displayed -> Excerpts need to be stored  WORKS ✓
 - Evaluation based on RFSM -> transcript needs to be processed by AI agent. This enables evaluation on many aspects but not fluency, which would need a different approach.
-- context file for accurate questions about the work
-- Built in timer and prompting phase transitions
+- context file for accurate questions about the work WORKS ✓
+- Built in timer and prompting phase transitions WORKS ✓
 
 Features: Maybe
 
