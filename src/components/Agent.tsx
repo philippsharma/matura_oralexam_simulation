@@ -25,20 +25,19 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
   const {startSession, endSession, sendContextualUpdate} = useConversationControls()
   const {status} = useConversationStatus()
 
-  const timeAlerts = [
-    {
-      atSecondsLeft: 10 * 60,
-      onReach: () => sendContextualUpdate(`Il reste environ 10 minutes d'examen. La phase 3 devrait être en cours.`)
-    },
-    {
-      atSecondsLeft: 5 * 60,
-      onReach: () => sendContextualUpdate(`Il reste environ 5 minutes. Si ce n'est pas encore fait, passe aux questions sur l'œuvre entière (phase 4).`)
-    },
-    {
-      atSecondsLeft: 60,
-      onReach: () => sendContextualUpdate(`Il reste environ 1 minute. Termine la question en cours, puis remercie l'élève et annonce la fin de l'examen.`)
-    },
+  // [minutes left, expected part of the exam / instruction] (no phase numbers, so the agent doesn't repeat them)
+  const checkpoints: [number, string][] = [
+    [13, `Il reste environ 13 minutes. Le résumé de l'extrait devrait être en cours.`],
+    [11, `Il reste environ 11 minutes. Il serait temps de situer l'extrait dans l'œuvre.`],
+    [8, `Il reste environ 8 minutes. La discussion de l'extrait dans l'œuvre devrait être en cours.`],
+    [5, `Il reste environ 5 minutes. Si ce n'est pas encore fait, élargis aux questions sur l'œuvre entière.`],
+    [3, `Il reste environ 3 minutes. Continue avec des questions sur l'œuvre entière.`],
+    [1, `Il reste environ 1 minute. Laisse l'élève finir sa réponse, puis remercie-le et annonce la fin de l'examen.`],
   ]
+  const timeAlerts = checkpoints.map(([minutes, text]) => ({
+    atSecondsLeft: minutes * 60,
+    onReach: () => sendContextualUpdate(text),
+  }))
 
   async function start() {
     const tokenRes = await getToken(code)
