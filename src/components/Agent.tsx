@@ -1,14 +1,15 @@
 import {
   useConversationControls,
   useConversationStatus,
-  
+  type HookOptions,
 } from "@elevenlabs/react"
 
 import type {TokenFailureReason} from "../api/getToken"
 import getToken from "../api/getToken"
 import type {ExamContext} from "../literature/types.ts"
 import Timer from "./Timer.tsx"
-import TextChat from "./TextChat.tsx"
+import TextChat, { type ChatMessage } from "./TextChat.tsx"
+import { useState } from "react"
 
 const EXAM_SECONDS = 15 * 60
 
@@ -23,8 +24,10 @@ type AgentProps = {
 export default function Agent({setErrorReason, setStage, code, examContext}: AgentProps) {
 
 
-  const {startSession, endSession, sendContextualUpdate} = useConversationControls()
+  const {startSession, endSession, sendContextualUpdate, sendUserMessage} = useConversationControls()
   const {status} = useConversationStatus()
+  const [textOnly, setTextOnly] = useState(false) // if true, the agent will only send text messages, no audio
+  const [messages, setMessages] = useState<ChatMessage[]>([])
 
   // [minutes left, expected part of the exam / instruction] (no phase numbers, so the agent doesn't repeat them)
   const checkpoints: [number, string][] = [
@@ -39,6 +42,10 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
     atSecondsLeft: minutes * 60,
     onReach: () => sendContextualUpdate(text),
   }))
+  
+  function toggleTextOnly() {
+    setTextOnly(prev => !prev)
+  }
 
   async function start() {
     const tokenRes = await getToken(code)
@@ -46,13 +53,36 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
     if (tokenRes.ok) {
       setStage("exam")
       setErrorReason(null)
-      startSession({conversationToken: tokenRes.token,
-      dynamicVariables: examContext})
+      const config: HookOptions = textOnly ? {
+        conversationToken: tokenRes.token,
+        dynamicVariables: examContext,
+        overrides: {
+          conversation: {
+            textOnly: true
+          }
+        },
+        onMessage: ({role, message}) => {
+          if (role === "agent") addMessage("agent", message)
+        },
+      } : {
+        conversationToken: tokenRes.token,
+        dynamicVariables: examContext
+      }
+      startSession(config)
     } else {
       setErrorReason(tokenRes.reason)
     }
     
   
+  }
+
+  function addMessage(role: ChatMessage["role"], text: string) {
+    setMessages(prev => [...prev, {role, text}])
+  }
+
+  function sendMessage(text: string) {
+    addMessage("user", text)
+    sendUserMessage(text)
   }
   
   if (status === "connected"){
@@ -61,16 +91,20 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
       <>
         <p>You are now in the exam.</p>
         <Timer durationSeconds={EXAM_SECONDS} alerts={timeAlerts} onEnd={endSession}/>
+        {textOnly && <TextChat messages={messages} sendMessage={sendMessage} />}
         <button onClick={endSession}>End</button>
       </>
     )
   }
   else {
     return (<>
+        <button onClick={toggleTextOnly}>
+          {textOnly ? "Text only: ON" : "Text only: OFF"}
+        </button>
+          
         <button onClick={start}>
           Start 
         </button>
-        <TextChat/>
     </>)
   }
 } 

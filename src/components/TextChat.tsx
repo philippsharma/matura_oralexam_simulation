@@ -1,32 +1,41 @@
-import {useState} from "react"
+import {useEffect, useRef} from "react"
 
 export type ChatMessage = {
   role: "user" | "agent",
   text: string
 }
 
-export default function TextChat() {
-  const [messages, setMessages] = useState<ChatMessage[]>([])
+type TextChatProps = {
+  messages: ChatMessage[],
+  sendMessage: (text: string) => void
+}
 
+export default function TextChat({messages, sendMessage}: TextChatProps) {
+  const scrollBox = useRef<HTMLDivElement>(null)
 
-  function addMessage(role: ChatMessage["role"], text: string) {
-    setMessages(prev => [...prev, {role, text}])
-  }
+  // scroll to the newest message whenever one is added
+  useEffect(() => {
+    scrollBox.current?.scrollTo({top: scrollBox.current.scrollHeight})
+  }, [messages])
+
 
   function send(formData: FormData) {
     
     const text = formData.get("text")
     if (typeof text !== "string" || !text.trim()) return
-    addMessage("user", text.trim())
+    sendMessage(text.trim())
   }
 
   return (
     <div>
-      {messages.map((message, i) => (
-        <p key={i}>
-          <strong>{message.role === "agent" ? "Examinateur" : "Élève"} :</strong> {message.text}
-        </p>
-      ))}
+      {/* fixed max height: the messages scroll inside this box, the input stays below it */}
+      <div ref={scrollBox} style={{maxHeight: "50vh", overflowY: "auto"}}>
+        {messages.map((message, i) => (
+          <p key={i}>
+            <strong>{message.role === "agent" ? "Examinateur" : "Élève"} :</strong> {message.text}
+          </p>
+        ))}
+      </div>
       <form action={send}>
         <input type="text" name="text" placeholder="Type your message here..."/>
         <button type="submit">Send</button>
