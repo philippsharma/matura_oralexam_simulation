@@ -37,7 +37,7 @@ export default function TextChat({messages, sendMessage}: TextChatProps) {
         ))}
       </div>
       <form action={send}>
-        <input type="text" name="text" placeholder="Type your message here..."/>
+        <input type="text" name="text" placeholder="Type your message here..." style={{width: "70%", padding: "0.6rem", fontSize: "1rem"}}/>
         <button type="submit">Send</button>
       </form>
     </div>
