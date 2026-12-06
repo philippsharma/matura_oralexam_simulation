@@ -54,7 +54,7 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
       setStage("exam")
       setErrorReason(null)
       const config: HookOptions = textOnly ? {
-        conversationToken: tokenRes.token,
+        signedUrl: tokenRes.signedUrl, // text only needs a websocket connection, which needs the signed url
         dynamicVariables: examContext,
         overrides: {
           conversation: {

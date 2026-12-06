@@ -4,8 +4,9 @@ export type TokenFailureReason = "invalid-code" | "server-error" | "network-erro
 
 export type TokenResult = {
   ok: true,
-  token: string
-} | 
+  token: string,     // conversation token, for voice (webrtc)
+  signedUrl: string  // signed url, for the text only mode (websocket)
+} |
 {
   ok: false,
   reason: TokenFailureReason
@@ -18,9 +19,10 @@ export default async function getToken(code: string): Promise<TokenResult> {
         const reason = res.status === 401 ? "invalid-code" : "server-error"; //error reasons adjusted to user reaction: only 'invalid code' user can fix, some client errors treated as server errors
         return {ok: false, reason: reason}
       }
-      const {token}: {token: string} = await res.json()
+      const {token, signedUrl}: {token: string, signedUrl: string} = await res.json()
       if (!(typeof token === "string")|| token === "") return {ok: false, reason: "server-error"}
-      return {ok: true, token: token}
+      if (!(typeof signedUrl === "string")|| signedUrl === "") return {ok: false, reason: "server-error"}
+      return {ok: true, token: token, signedUrl: signedUrl}
     } catch (e) {
       console.log(e);
       if (e instanceof SyntaxError) { // catches invalid json
