@@ -8,6 +8,7 @@ import type {TokenFailureReason} from "../api/getToken"
 import getToken from "../api/getToken"
 import type {ExamContext} from "../literature/types.ts"
 import Timer from "./Timer.tsx"
+import TextChat from "./TextChat.tsx"
 
 const EXAM_SECONDS = 15 * 60
 
@@ -65,8 +66,11 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
     )
   }
   else {
-    return <button onClick={start}>
-      Start 
-    </button>
+    return (<>
+        <button onClick={start}>
+          Start 
+        </button>
+        <TextChat/>
+    </>)
   }
 } 
