@@ -90,8 +90,8 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
     return (
       <>
         <p>You are now in the exam.</p>
-        <Timer durationSeconds={EXAM_SECONDS} alerts={timeAlerts} onEnd={endSession}/>
-        {textOnly && <TextChat messages={messages} sendMessage={sendMessage} />}
+        {textOnly ? <TextChat messages={messages} sendMessage={sendMessage} /> 
+        : <Timer durationSeconds={EXAM_SECONDS} alerts={timeAlerts} onEnd={endSession}/> }
         <button onClick={endSession}>End</button>
       </>
     )
