@@ -37,7 +37,19 @@ export default function TextChat({messages, sendMessage}: TextChatProps) {
         ))}
       </div>
       <form action={send}>
-        <input type="text" name="text" placeholder="Type your message here..." style={{width: "70%", padding: "0.6rem", fontSize: "1rem"}}/>
+        <textarea
+          name="text"
+          rows={4}
+          placeholder="Type your message here... (Enter to send, Shift+Enter for a new line)"
+          style={{width: "70%", padding: "0.6rem", fontSize: "1rem"}}
+          onKeyDown={(e) => {
+            // Enter submits the form like the button does; Shift+Enter keeps the default (new line)
+            if (e.key === "Enter" && !e.shiftKey) {
+              e.preventDefault()
+              e.currentTarget.form?.requestSubmit()
+            }
+          }}
+        />
         <button type="submit">Send</button>
       </form>
     </div>
