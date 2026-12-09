@@ -18,12 +18,17 @@ export default async function(req: Request) {
 
     const {token} = await tokenRes.json()
     const {signed_url} = await signedUrlRes.json()
-    console.log("Agent ID used:", process.env.ELEVENLABS_AGENT_ID);
+    console.log("Agent ID used:", process.env.ELEVENLABS_AGENT_ID, "Branch:", process.env.ELEVENLABS_BRANCH_ID ?? "default");
     return Response.json({token, signedUrl: signed_url})
 }
 
 function fetchFromElevenLabs(endpoint: "token" | "get-signed-url") {
-    return fetch(`https://api.elevenlabs.io/v1/convai/conversation/${endpoint}?agent_id=${process.env.ELEVENLABS_AGENT_ID}`,
+    const params = new URLSearchParams({agent_id: process.env.ELEVENLABS_AGENT_ID!})
+    // optional: use a specific agent branch (e.g. for testing a prompt variant); without it, ElevenLabs uses its default routing
+    const branchId = process.env.ELEVENLABS_BRANCH_ID
+    if (branchId) params.set("branch_id", branchId)
+
+    return fetch(`https://api.elevenlabs.io/v1/convai/conversation/${endpoint}?${params}`,
         {headers: {"xi-api-key": process.env.ELEVENLABS_API_KEY!}}
     )
 }
