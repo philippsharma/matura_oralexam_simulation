@@ -1,5 +1,6 @@
 import {
   useConversationControls,
+  useConversationMode,
   useConversationStatus,
   type HookOptions,
 } from "@elevenlabs/react"
@@ -9,7 +10,7 @@ import getToken from "../api/getToken"
 import type {ExamContext} from "../literature/types.ts"
 import Timer from "./Timer.tsx"
 import TextChat, { type ChatMessage } from "./TextChat.tsx"
-import { useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
 const EXAM_SECONDS = 15 * 60
 
@@ -26,8 +27,11 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
 
   const {startSession, endSession, sendContextualUpdate, sendUserMessage} = useConversationControls()
   const {status} = useConversationStatus()
+  const {mode} = useConversationMode()
   const [textOnly, setTextOnly] = useState(false) // if true, the agent will only send text messages, no audio
   const [messages, setMessages] = useState<ChatMessage[]>([])
+  // time alert waiting to be sent (ref: must survive re-renders, but changing it shouldn't re-render or re-run the effect below)
+  const pendingAlert = useRef<string | null>(null)
 
   // [minutes left, expected part of the exam / instruction] (no phase numbers, so the agent doesn't repeat them)
   const checkpoints: [number, string][] = [
@@ -40,8 +44,17 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
   ]
   const timeAlerts = checkpoints.map(([minutes, text]) => ({
     atSecondsLeft: minutes * 60,
-    onReach: () => sendContextualUpdate(text),
+    onReach: () => { pendingAlert.current = text },
   }))
+
+  // Send pending alerts only when the agent stops speaking (student's turn begins), so they never
+  // arrive while the LLM is generating a reply (suspected cause of primary LLM failures / fallbacks)
+  useEffect(() => {
+    if (mode === "listening" && pendingAlert.current) {
+      sendContextualUpdate(pendingAlert.current)
+      pendingAlert.current = null
+    }
+  }, [mode, sendContextualUpdate])
   
   function toggleTextOnly() {
     setTextOnly(prev => !prev)
@@ -49,6 +62,7 @@ export default function Agent({setErrorReason, setStage, code, examContext}: Age
 
   async function start() {
     const tokenRes = await getToken(code)
+    pendingAlert.current = null // don't carry over an unsent alert from a previous session
     
     if (tokenRes.ok) {
       setStage("exam")
