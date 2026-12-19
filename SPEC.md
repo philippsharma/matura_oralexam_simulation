@@ -52,21 +52,52 @@ Phase 2: student is asked to summarize the core ideas
 Phase 3: student is asked to elaborate on connection between the excerpt and the text as a whole, and additionally the literary current 
 Phase 4: student answers questions about content-related and historical aspects of the text
 
-Evaluation rubric:
+Evaluation:
 
 (RFSM reference: section 2.4.3.2)
+In this section of the RFSM, evaluation criteria are grouped under "linguistic expression" ("sprachlicher Ausdruck"), which I will call "language skills" from now on, and knowledge about the literary work. Each of these groups then further divides into subpoints:
 
 - Language skills:
-Fluency and correct pronunciation (optional, not part of mvp); accuracy in regard to word formation and sentence structure; sophistication and appropriateness of vocabulary; complexity of the linguistic structures used
+accuracy in regard to word formation and sentence structure ("Korrektheit bezüglich Formenbildung und Satzbau"); Variety and appropriateness of vocabulary ("Differenziertheit und Angemessenheit des Wortschatzes"); elaborateness  of the linguistic structures used ("Elaboriertheit der verwendeten sprachlichen Strukturen"); 
+Fluency ("Sprachfluss"); (additionally, pronunciation is mentioned, however this will be left out since it cannot be graded under our current format)
+
 
 - Knowledge of chosen literature work:
 Plot, Characters, Themes and Motives, historical background, stylistic features
+
+For grading these two groups of criteria, I have taken two different approaches. For grading the linguistic skills, I have decided to take an analytic approach - i.e. the LLM chooses a separate grade for each subskill, and then a weighted sum is calculated from these grades. This approach works because you typically get enough evidence for each subskill, with all of them being fairly assessable independently. 
+
+For choosing a grade for each subskill, descriptors corresponding to grades 2-6 are provided, with half steps for grades 4-6. These have been adapted from the CEFR – Supplementary Volume (© Council of Europe, 2021) in French. Since CEFR uses reference levels, the following mapping has been used to obtain swiss grade format:
+
+|-----|-----|
+| 6   | C1-2| 
+| 5.5 | B2+ | 
+| 5   | B2  | 
+| 4.5 | B1+ | 
+| 4   | B1  | 
+| 3   | A2  |
+| 2   | A1  | 
+
+Since B2 seems to be the expected level in the oral matura exam according to my research, mapping B2 to 5 as a "good" performance seemed appropriate. 
+
+The subskills mentioned in 
+
+Les repères CECR servent de source de formulation, pas d'équivalence officielle.
+
+
+
+
+
 
 - Ability to understand the impulses and questions from the examiner and to react to unexpected prompts
 
 Output: Each of the three criterions graded 1-6, half steps. A short explanation text for each outcome, using excerpts from the trannscript as evicence. Summary grade 1-6, rounded to nearest 0.5. >= 4 -> pass. Weighting (not based on RFSM): Language skills: 40%; Knowledge of chosen literature work: 40%; Ability to understand impulses and questions: 20%;
 
 Privacy: Hume stores audio when data retention is on 
+
+
+
+
 
 Notes:
 
@@ -75,3 +106,4 @@ In context files, there is no separate field for more in-depth information about
 
 - Excerpt questions:
 From the description of the phases of the oral exam (2.4.2.2), it's not clear whether the student should be asked questions which are specific to the *excerpt*. Phase 3 only describes "making connections between excerpt and the whole work, and the literary current" and does not mention questions explicity, unlike phase 4. However, it makes sense to ask excerpt-specific questions, since the student gets 15 minutes of preparation time to read the excerpt. Answering question about it would has more educational value than solely summarizing and situating it within the plot of the work. Thus, I have decided to include excerpt-level questions which will be asked during phase 3, interpreting "making connections between excerpt, whole work and literary current" as also answering excerpt-specific questions.
+

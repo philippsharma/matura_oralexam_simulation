@@ -1,7 +1,9 @@
 # Grille d'évaluation – Examen oral de maturité, français (niveau standard)
 
 Base : RFSM 2.4.3.2 (critères de l'examen oral de langue seconde).
-Descripteurs adaptés du CECR – Volume complémentaire (© Conseil de l'Europe, 2021), chapitre 5 et annexe 3.
+Descripteurs adaptés du CECR – Volume complémentaire (© Conseil de l'Europe, 2021), abrégé ci-dessous « VC ». Les numéros de page renvoient à l'édition française.
+
+> **Convention de relecture :** le texte entre ⟨ ⟩ est une adaptation ou un ajout propre, absent du CECR. Tout le reste est repris (quasi) mot pour mot du descripteur indiqué. Les ⟨ ⟩ seront retirés dans la version finale.
 
 > **[À VALIDER AVEC L'ENSEIGNANT·E]** Les correspondances notes ↔ niveaux CECR, la pondération finale et la règle de « meilleur ajustement » sont des propositions.
 
@@ -30,12 +32,12 @@ Tu attribues **une note par critère** (3 critères). Tu ne calcules **pas** la 
 
 | Note | Repère CECR **[À VALIDER]** | Signification |
 |---|---|---|
-| 6 | C1 | excellent |
-| 5 | B2 | bon – objectif de la maturité atteint |
-| 4 | B1 | suffisant |
-| 3 | A2 | insuffisant |
-| 2 | A1 | très insuffisant |
-| 1 | – | aucune performance évaluable |
+| 6 | C1-2 | excellent |
+| 5 | B2   | bon – objectif de la maturité atteint |
+| 4 | B1   | suffisant |
+| 3 | A2   | insuffisant |
+| 2 | A1   | très insuffisant |
+| 1 | –    | aucune performance évaluable |
 
 Les repères CECR servent de source de formulation, pas d'équivalence officielle.
 
@@ -47,59 +49,59 @@ Les repères CECR servent de source de formulation, pas d'équivalence officiell
 
 Évalue chaque sous-point (niveau + preuves), puis attribue **une note** au critère par meilleur ajustement.
 
-### 1a. Correction grammaticale *(Korrektheit der Formenbildung und des Satzbaus)*
+### 1a. Correction grammaticale *(Korrektheit Formenbildung und Satzbau)*
 
-Source : CECR « Correction grammaticale ».
+Source : VC 5.1 « Correction grammaticale », p. 138.
 
-- **6** – Maintient constamment un haut degré de correction grammaticale ; les erreurs sont rares et difficiles à repérer.
-- **5** – A une bonne maîtrise grammaticale. Des bévues occasionnelles, des erreurs non systématiques et de petites fautes syntaxiques peuvent encore se produire, mais elles sont rares et peuvent souvent être corrigées rétrospectivement. Ne fait pas de fautes conduisant à des malentendus.
-- **4** – Communique avec une correction suffisante ; en règle générale, a une bonne maîtrise grammaticale malgré de nettes influences de la langue maternelle. Des erreurs se produisent, mais le sens général de ce qu'il(elle) veut exprimer reste clair.
-- **3** – Peut utiliser des structures simples correctement mais commet encore systématiquement des erreurs élémentaires (accords, temps, conjugaisons de base) ; le sens général reste cependant le plus souvent clair.
-- **2** – A un contrôle limité de quelques structures simples appartenant à un répertoire mémorisé ; les erreurs gênent souvent la compréhension.
+- **6** – Peut maintenir constamment un haut degré de correction grammaticale ; les erreurs sont rares et difficiles à repérer.
+- **5** – A une bonne maîtrise grammaticale. Des bévues occasionnelles, des erreurs non systématiques et de petites fautes syntaxiques peuvent encore se produire mais elles sont rares et peuvent souvent être corrigées rétrospectivement. Ne fait pas de fautes conduisant à des malentendus.
+- **4** – Communique avec une correction suffisante ; en règle générale, a une bonne maîtrise grammaticale malgré de nettes influences de la langue maternelle. Des erreurs peuvent se produire mais le sens général de ce qu'il(elle) veut exprimer reste clair. ⟨« dans des contextes familiers » omis⟩
+- **3** – Peut utiliser des structures simples correctement mais commet encore systématiquement des erreurs élémentaires ⟨(accords, temps, conjugaisons de base)⟩ ; le sens général de ce qu'il(elle) veut dire reste cependant ⟨le plus souvent⟩ clair.
+- **2** – A un contrôle limité de structures syntaxiques et de formes grammaticales simples appartenant à un répertoire mémorisé.
 
 ### 1b. Étendue et élaboration des structures *(Elaboriertheit der Strukturen)*
 
-Sources : CECR « Étendue linguistique générale », « Cohérence et cohésion ».
+Sources : VC 5.1 « Étendue linguistique générale », p. 136–137 ; VC 5.3 « Cohérence et cohésion », p. 147.
 
-- **6** – Peut utiliser une gamme étendue de structures grammaticales complexes de façon appropriée et avec beaucoup de souplesse. Produit un discours clair, fluide et bien structuré, avec un usage contrôlé de connecteurs et d'articulateurs.
-- **5** – Peut développer des arguments en utilisant des phrases complexes (subordonnées, subjonctif, hypothèses, etc.) sans donner l'impression d'avoir à restreindre ce qu'il(elle) souhaite dire. Utilise une variété de mots de liaison pour marquer clairement les relations entre les idées, même s'il peut y avoir quelques « sauts » dans une longue intervention.
-- **4** – Possède une gamme assez étendue de langue pour expliquer les points principaux d'une idée avec assez de précision et exprimer sa pensée sur un sujet culturel ou abstrait. Relie ses idées en une suite linéaire de points ; les structures restent majoritairement simples.
-- **3** – Utilise surtout des modèles de phrases élémentaires et des expressions mémorisées ; relie des groupes de mots avec des connecteurs simples (*et*, *mais*, *parce que*).
-- **2** – Énoncés isolés, très courts ; peu ou pas de liaison entre les idées.
+- **6** – Peut utiliser une gamme étendue de structures grammaticales complexes de façon appropriée et avec beaucoup de souplesse. Peut produire un ⟨discours⟩ clair, fluide et bien structuré, démontrant un usage contrôlé de moyens linguistiques de structuration et d'articulation, de connecteurs et d'articulateurs.
+- **5** – Peut s'exprimer clairement et sans donner l'impression d'avoir à restreindre ce qu'il(elle) souhaite dire. Possède une gamme assez étendue de langue pour pouvoir faire des descriptions claires, exprimer des points de vue et développer des arguments en utilisant des phrases complexes ⟨(subordonnées, subjonctif, hypothèses, etc.)⟩. Peut utiliser un nombre limité d'articulateurs pour relier ses énoncés dans un discours clair et cohérent, bien qu'il puisse y avoir quelques « sauts » dans une longue intervention.
+- **4** – Possède une gamme assez étendue de langue pour expliquer les points principaux d'un problème ou d'une idée avec assez de précision et exprimer sa pensée sur des sujets abstraits ou culturels ⟨comme une œuvre littéraire⟩. Peut relier une série d'éléments courts, simples et distincts en une suite linéaire de points qui s'enchaînent. ⟨Les structures restent majoritairement simples.⟩
+- **3** – Peut utiliser des modèles de phrases élémentaires et communiquer à l'aide d'expressions mémorisées, de groupes de quelques mots et d'expressions toutes faites. Peut relier des groupes de mots avec des connecteurs simples tels que « et », « mais » et « parce que ».
+- **2** – Peut utiliser quelques structures élémentaires dans des phrases à une seule clause avec quelques omissions ou simplifications d'éléments. Peut relier des groupes de mots avec des connecteurs élémentaires tels que « et » ou « mais ».
 
 ### 1c. Vocabulaire : étendue et précision *(Differenziertheit des Wortschatzes)*
 
-Sources : CECR « Étendue du vocabulaire », « Maîtrise du vocabulaire », « Précision ».
-Tiens compte en particulier du vocabulaire nécessaire pour parler d'une œuvre littéraire (*personnage, scène, acte, thème, ironie, comique, dénouement, monologue*, etc.).
+Sources : VC 5.1 « Étendue du vocabulaire », p. 137 ; VC 5.1 « Maîtrise du vocabulaire », p. 138–139 ; VC 5.3 « Précision », p. 147–148.
+⟨Tiens compte en particulier du vocabulaire nécessaire pour parler d'une œuvre littéraire (*personnage, scène, acte, thème, ironie, comique, dénouement, monologue*, etc.) : c'est le « domaine » de l'élève au sens du CECR.⟩
 
-- **6** – Possède une bonne maîtrise d'un vaste répertoire lexical, y compris le vocabulaire de l'analyse littéraire ; peut choisir entre plusieurs possibilités lexicales et surmonter facilement les lacunes par des périphrases. Utilise un vocabulaire moins courant de façon appropriée ; pas d'erreurs de vocabulaire significatives. Peut nuancer la force d'une affirmation (certitude, doute).
-- **5** – Possède une bonne gamme de vocabulaire, y compris des termes courants de l'analyse littéraire. Peut varier sa formulation pour éviter des répétitions fréquentes, mais des lacunes lexicales peuvent encore provoquer des hésitations et l'usage de périphrases. L'exactitude du vocabulaire est généralement élevée ; des confusions se produisent sans gêner la communication.
-- **4** – Possède un vocabulaire suffisant pour parler de l'œuvre, souvent à l'aide de périphrases ; le vocabulaire limité conduit à des répétitions. Peu de termes d'analyse littéraire. Des erreurs de vocabulaire se produisent quand il s'agit d'exprimer une pensée plus complexe.
-- **3** – Vocabulaire restreint et répétitif ; doit souvent transiger sur le sens faute de mots. Emprunts à d'autres langues ou mots inventés fréquents.
-- **2** – Répertoire très limité de mots isolés ; ne permet pas de parler de l'œuvre.
+- **6** – Possède une bonne maîtrise d'un vaste répertoire lexical lui permettant de surmonter facilement les lacunes par des périphrases sans recherche évidente d'expressions et de stratégies d'évitement. Peut choisir entre plusieurs possibilités lexicales en utilisant des synonymes. Utilise un vocabulaire moins courant de façon idiomatique et appropriée. Commet éventuellement de petites bévues, mais pas d'erreurs de vocabulaire significatives. Peut utiliser à bon escient les modalités linguistiques pour indiquer la force d'une affirmation, d'un argument ou d'un point de vue.
+- **5** – Possède une bonne gamme de vocabulaire pour les sujets relatifs à son domaine et les sujets plus généraux ; peut comprendre et utiliser les termes techniques généraux de son domaine ⟨(ici : l'analyse littéraire)⟩. Peut varier sa formulation pour éviter des répétitions fréquentes, mais des lacunes lexicales peuvent encore provoquer des hésitations et l'usage de périphrases. L'exactitude du vocabulaire est généralement élevée bien que des confusions et le choix de mots incorrects se produisent sans gêner la communication.
+- **4** – Possède un vocabulaire suffisant pour s'exprimer à l'aide de périphrases ⟨sur l'œuvre⟩, mais le vocabulaire limité conduit à des répétitions et parfois même à des difficultés de formulation. Montre une bonne maîtrise du vocabulaire élémentaire mais des erreurs sérieuses se produisent encore quand il s'agit d'exprimer une pensée plus complexe. Peut expliquer les points principaux d'une idée ou d'un problème avec une précision suffisante. ⟨Peu de termes d'analyse littéraire.⟩
+- **3** – Possède un vocabulaire suffisant pour satisfaire les besoins communicatifs élémentaires. Peut communiquer ce qu'il(elle) veut dire dans un échange d'information limité, simple et direct, mais doit généralement transiger sur le sens. ⟨Emprunts à d'autres langues ou mots inventés fréquents.⟩
+- **2** – Possède un répertoire élémentaire de mots isolés et d'expressions relatifs à des situations concrètes précises. ⟨Ne permet pas de parler de l'œuvre.⟩
 
 ### 1d. Adéquation *(Angemessenheit des Wortschatzes)*
 
-Source : CECR « Adéquation sociolinguistique ».
-Situation : examen oral formel avec un examinateur (registre soutenu/standard, vouvoiement).
+Source : VC 5.2 « Adéquation sociolinguistique », p. 143.
+⟨Situation : examen oral formel avec un examinateur (registre standard/soutenu, vouvoiement).⟩
 
-- **6** – Maintient un registre formel cohérent et approprié à la situation d'examen ; peut ajuster le niveau de formalité avec souplesse.
-- **5** – S'exprime clairement et poliment dans un registre formel approprié à la situation ; quelques écarts mineurs.
-- **4** – S'exprime surtout dans un registre neutre ; connaît les règles de politesse importantes. Des tournures familières apparaissent, sans être déplacées au point de gêner.
-- **3** – Registre souvent inadapté (familier, tutoiement) ou mal maîtrisé.
-- **2** – Aucun contrôle du registre.
+- **6** – Peut ajuster le niveau de formalité (registre et style) pour s'adapter au contexte social (formel, informel ou familier) et garder un registre oral cohérent.
+- **5** – Peut s'exprimer avec assurance, clairement et poliment dans un registre formel ou informel approprié à la situation et aux personnes concernées.
+- **4** – Peut s'exprimer et répondre à un large éventail de fonctions langagières en utilisant leurs expressions les plus courantes dans un registre neutre. Est conscient(e) des règles de politesse importantes et se conduit de manière appropriée. ⟨Des tournures familières peuvent apparaître sans être déplacées au point de gêner.⟩
+- **3** – Peut se débrouiller dans des échanges sociaux très courts en utilisant les formes quotidiennes polies d'accueil et de contact. ⟨Registre souvent inadapté à la situation d'examen (familier, tutoiement).⟩
+- **2** – Peut établir un contact social de base en utilisant les formes de politesse les plus élémentaires. ⟨Aucun contrôle du registre au-delà.⟩
 
 ### 1e. Aisance *(Sprachfluss)*
 
-Source : CECR « Aisance ».
+Source : VC 5.3 « Aisance », p. 148.
 
-> **Attention :** une transcription ne montre ni les pauses, ni le débit, ni l'intonation. N'évalue que ce qui est visible : longueur et développement des interventions, phrases abandonnées, faux départs, reformulations, hésitations transcrites (*euh*), besoin d'être relancé par l'examinateur. Si les indices sont insuffisants, indique « peu d'indices » et donne moins de poids à ce sous-point.
+> ⟨**Attention :** une transcription ne montre ni les pauses, ni le débit, ni l'intonation. N'évalue que ce qui est visible : longueur et développement des interventions, phrases abandonnées, faux départs, reformulations, hésitations transcrites (*euh*), besoin d'être relancé par l'examinateur. Si les indices sont insuffisants, indique « peu d'indices » et donne moins de poids à ce sous-point.⟩
 
-- **6** – S'exprime avec aisance et spontanéité ; interventions longues et développées ; seul un sujet conceptuellement difficile semble interrompre le flot du discours.
-- **5** – Peut parler relativement longtemps ; quelques hésitations en cherchant des tournures, mais peu de ruptures. Interagit de façon régulière sans effort visible de part et d'autre.
-- **4** – S'exprime avec une certaine aisance ; malgré des problèmes de formulation (faux départs, phrases abandonnées), continue à parler efficacement sans aide.
-- **3** – Interventions brèves ; reformulations, faux départs et hésitations très évidents ; a souvent besoin d'être relancé(e).
-- **2** – Énoncés très courts et isolés ; la communication dépend largement de l'examinateur.
+- **6** – Peut s'exprimer avec aisance et spontanéité presque sans effort ; seul un sujet conceptuellement difficile est susceptible de gêner le flot naturel et fluide du discours. ⟨Interventions longues et développées.⟩
+- **5** – Peut parler relativement longtemps avec un débit assez régulier bien qu'il(elle) puisse hésiter en cherchant des tournures et des expressions ; on remarque peu de longues pauses. Peut communiquer avec un tel degré d'aisance et de spontanéité qu'une interaction régulière est tout à fait possible sans imposer d'effort de part et d'autre.
+- **4** – Peut s'exprimer avec une certaine aisance. Malgré quelques problèmes de formulation ayant pour conséquence pauses et impasses, est capable de continuer à parler efficacement sans aide.
+- **3** – Peut se faire comprendre dans de brèves interventions, même si la reformulation, les pauses et les faux démarrages sont très évidents. ⟨A souvent besoin d'être relancé(e).⟩
+- **2** – Peut se débrouiller avec des énoncés très courts, isolés, généralement stéréotypés, avec de nombreuses pauses pour rechercher des expressions.
 
 ### Note du critère 1
 
@@ -111,31 +113,31 @@ Une note (1–6, demi-notes possibles) par meilleur ajustement sur 1a–1e.
 
 *RFSM : Kenntnis des Werks (Handlung, Charaktere, Themen und Motive, geschichtlicher Hintergrund, Stilmittel).*
 
+> ⟨Le CECR décrit la compétence langagière, pas la connaissance d'une œuvre. Ce critère est donc surtout une construction propre, inspirée de la progression « connaissance du texte » des grilles cantonales (B1 : contenu, personnages, relations, message → B2 : + fonctionnement du texte → C1 : + fonction de ces éléments). Les phrases hors ⟨ ⟩ viennent des échelles VC « Analyser et critiquer des textes créatifs », p. 113–114, et « Exprimer une réaction personnelle à l'égard des textes créatifs », p. 112–113.⟩
+
 ### Étape 1 : statut de chaque domaine
 
-Pour chaque domaine, indique : **solide** / **avec lacunes** / **erreurs** / **non testé**, avec citations.
+⟨Pour chaque domaine, indique : **solide** / **avec lacunes** / **erreurs** / **non testé**, avec citations.⟩
 
 | Domaine | Ce qu'on attend |
 |---|---|
-| Intrigue | situer l'extrait dans l'œuvre ; connaître le déroulement et les événements clés |
-| Personnages | traits, motivations, relations entre les personnages |
-| Thèmes et motifs | thèmes principaux, motifs récurrents, lien avec l'extrait |
-| Contexte historique | époque, auteur, genre, mouvement littéraire, contexte social |
-| Procédés stylistiques | procédés dans l'extrait (comique, ironie, registres, structure, etc.) et leur effet |
+| Intrigue | ⟨situer l'extrait dans l'œuvre ; connaître le déroulement et les événements clés⟩ |
+| Personnages | ⟨traits, motivations, relations entre les personnages⟩ |
+| Thèmes et motifs | ⟨thèmes principaux, motifs récurrents, lien avec l'extrait⟩ |
+| Contexte historique | ⟨époque, auteur, genre, mouvement littéraire, contexte social⟩ |
+| Procédés stylistiques | ⟨procédés dans l'extrait (comique, ironie, registres, structure, etc.) et leur effet⟩ |
 
 ### Étape 2 : note
 
-Source : progression de type « connaissance du texte » (grilles cantonales) et CECR « Analyser et critiquer des textes créatifs », « Exprimer une réaction personnelle à l'égard des textes créatifs ».
-
-- **6** – Connaissance sûre et détaillée dans les domaines testés. Explique non seulement **ce qui** se passe et **comment** le texte fonctionne, mais aussi **à quoi** servent ces éléments (effet sur le public, sens de l'œuvre). Interprétation personnelle nuancée et argumentée, appuyée sur des passages précis ; relie l'extrait à l'œuvre entière et à son contexte.
-- **5** – Connaissance solide de l'intrigue, des personnages et des thèmes, sans erreurs importantes. Peut expliquer **comment** le texte fonctionne (procédés stylistiques, structure, point de vue) et donner un avis motivé tenant compte des éléments thématiques et formels. Relie l'extrait à l'œuvre.
-- **4** – Connaît l'intrigue, les personnages principaux et leurs relations, et le message général. Peut désigner les épisodes importants et expliquer leur signification. Reste surtout descriptif ; l'analyse des procédés est absente ou superficielle. Quelques lacunes ou imprécisions.
-- **3** – Connaissance fragmentaire : erreurs sur des faits importants de l'intrigue ou des personnages, ou se limite à paraphraser l'extrait sans le situer dans l'œuvre.
-- **2** – Connaissance très lacunaire ou largement erronée ; ne peut pas parler de l'œuvre au-delà de quelques éléments isolés.
+- **6** – ⟨Connaissance sûre et détaillée dans les domaines testés. Explique non seulement **ce qui** se passe et **comment** le texte fonctionne, mais aussi **à quoi** servent ces éléments.⟩ Peut décrire et commenter la manière dont l'œuvre implique le public. Peut donner une interprétation personnelle d'un personnage d'une œuvre : son état psychologique ou émotionnel, les raisons de ses actions ainsi que leurs conséquences. ⟨Appuie son interprétation sur des passages précis ; relie l'extrait à l'œuvre entière et à son contexte.⟩
+- **5** – ⟨Connaissance solide de l'intrigue, des personnages et des thèmes, sans erreurs importantes.⟩ Peut donner un avis motivé sur une œuvre, tenir compte des éléments thématiques, structuraux et formels. Peut donner son interprétation personnelle du déroulement d'une intrigue, des personnages et des thèmes. ⟨Peut expliquer **comment** le texte fonctionne (procédés stylistiques, structure, point de vue). Relie l'extrait à l'œuvre.⟩
+- **4** – Peut désigner les épisodes et les événements les plus importants d'un récit et expliquer la signification des événements ainsi que leurs relations. Peut décrire les thèmes et les personnages clés. ⟨Connaît l'intrigue, les relations entre les personnages et le message général. Reste surtout descriptif ; l'analyse des procédés est absente ou superficielle. Quelques lacunes ou imprécisions.⟩
+- **3** – ⟨Connaissance fragmentaire : erreurs sur des faits importants de l'intrigue ou des personnages, ou se limite à paraphraser l'extrait sans le situer dans l'œuvre.⟩
+- **2** – ⟨Connaissance très lacunaire ou largement erronée ; ne peut pas parler de l'œuvre au-delà de quelques éléments isolés.⟩
 
 ### Fiabilité
 
-Si moins de trois domaines ont été testés, indique-le : la note est alors moins fiable. Base la note uniquement sur les domaines testés.
+⟨Si moins de trois domaines ont été testés, indique-le : la note est alors moins fiable. Base la note uniquement sur les domaines testés.⟩
 
 ---
 
@@ -143,13 +145,13 @@ Si moins de trois domaines ont été testés, indique-le : la note est alors moi
 
 *RFSM : Verstehen von Gesprächsimpulsen ; Reagieren auf Unerwartetes.*
 
-Sources : CECR « Comprendre un interlocuteur », « Interviewer et être interviewé », « Faire clarifier », « Compensation », annexe 3 « Interaction ».
+Sources : VC « Comprendre un interlocuteur », p. 77–78 ; « Interviewer et être interviewé », p. 86 ; « Faire clarifier », p. 96 ; « Compensation », p. 74 ; « S'adresser à un auditoire », p. 69 ; « Interaction orale générale », p. 77 ; annexe 3, colonne « Interaction », p. 189–191.
 
-- **6** – Comprend toutes les questions, y compris abstraites et complexes. Participe activement à l'entretien : développe et met en valeur les points discutés sans aide, relie habilement ses réponses aux questions et remarques de l'examinateur. Réagit spontanément et avec pertinence aux questions inattendues.
-- **5** – Comprend en détail ce qu'on lui dit. Prend des initiatives et développe ses idées sans grande aide ni relance. Face à une question inattendue, peut s'écarter de ce qu'il(elle) a préparé et répondre de façon pertinente ; peut faire clarifier les points équivoques. Utilise des périphrases pour contourner ses lacunes.
-- **4** – Comprend les questions clairement formulées, mais doit parfois faire répéter ou reformuler. Répond de façon pertinente mais reste assez dépendant(e) de l'examinateur pour faire avancer l'entretien. Les questions inattendues provoquent des difficultés, mais l'élève parvient à y répondre en partie.
-- **3** – Comprend les questions simples ; les questions plus complexes ou inattendues sont souvent mal comprises ou restent sans réponse pertinente. Réponses brèves ; peu ou pas d'initiative.
-- **2** – Comprend difficilement les questions, même simples ; répond souvent à côté.
+- **6** – Peut comprendre en détail un interlocuteur s'exprimant sur des sujets abstraits ou complexes, mais peut avoir besoin de faire confirmer quelques détails. Peut participer activement à un entretien en développant et en mettant en valeur le point discuté, couramment et sans aucune aide. Peut relier habilement ses contributions à celles d'autres locuteurs. ⟨Réagit spontanément et avec pertinence aux questions inattendues.⟩
+- **5** – Peut comprendre en détail ce qu'on lui dit en langue standard. Peut prendre des initiatives dans un entretien et développer ses idées, sans grande aide ni stimulation de la part de l'interlocuteur. Peut s'écarter spontanément ⟨de ce qu'il(elle) a préparé⟩ pour suivre les points ⟨soulevés par l'examinateur, y compris des questions inattendues⟩. Peut poser des questions pour vérifier qu'il(elle) a compris ce qu'une personne voulait dire et faire clarifier les points équivoques. Peut utiliser des périphrases et des paraphrases pour dissimuler des lacunes lexicales et structurales.
+- **4** – Peut suivre un discours clairement articulé et qui lui est destiné, mais devra quelquefois faire répéter certains mots ou expressions. Peut prendre certaines initiatives dans un entretien, mais reste très dépendant(e) de l'intervieweur pour l'interaction. Peut demander à quelqu'un de clarifier ou développer ce qui vient d'être dit. ⟨Les questions inattendues provoquent des difficultés, mais l'élève parvient à y répondre en partie.⟩
+- **3** – Peut généralement comprendre un discours clair et standard qui lui est adressé sur un sujet familier, à condition de pouvoir demander de répéter ou reformuler de temps à autre. Peut répondre à des questions simples et réagir à des déclarations simples dans un entretien. Peut indiquer qu'il(elle) suit mais est rarement capable de comprendre assez pour soutenir la conversation de son propre chef. ⟨Les questions inattendues restent souvent sans réponse pertinente.⟩
+- **2** – Peut interagir de façon simple, mais la communication dépend totalement de la répétition avec un débit plus lent, de la reformulation et des corrections. ⟨Répond souvent à côté.⟩
 
 ---
 
