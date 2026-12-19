@@ -52,22 +52,26 @@ Phase 2: student is asked to summarize the core ideas
 Phase 3: student is asked to elaborate on connection between the excerpt and the text as a whole, and additionally the literary current 
 Phase 4: student answers questions about content-related and historical aspects of the text
 
+# note: compare with prompt, mention additional nuances/changes
+
 Evaluation:
 
 (RFSM reference: section 2.4.3.2)
-In this section of the RFSM, evaluation criteria are grouped under "linguistic expression" ("sprachlicher Ausdruck"), which I will call "language skills" from now on, and knowledge about the literary work. Each of these groups then further divides into subpoints:
+In this section of the RFSM, evaluation criteria are grouped under "linguistic expression" ("sprachlicher Ausdruck"), which I will call "language skills", knowledge about the literary work, and ability to react to unexpected input. For obtaining the final grade, a partial grade is obtained for each criterion group, which are combined in a weighted mean. In the following, each criterion group and its grading approach will be discussed.
+
 
 - Language skills:
-accuracy in regard to word formation and sentence structure ("Korrektheit bezüglich Formenbildung und Satzbau"); Variety and appropriateness of vocabulary ("Differenziertheit und Angemessenheit des Wortschatzes"); elaborateness  of the linguistic structures used ("Elaboriertheit der verwendeten sprachlichen Strukturen"); 
-Fluency ("Sprachfluss"); (additionally, pronunciation is mentioned, however this will be left out since it cannot be graded under our current format)
+This group consists of several subskills, which are:
 
+Accuracy in regard to word formation and sentence structure ("Korrektheit bezüglich Formenbildung und Satzbau"); 
+Variety and appropriateness of vocabulary ("Differenziertheit und Angemessenheit des Wortschatzes"); 
+Elaborateness  of the linguistic structures used ("Elaboriertheit der verwendeten sprachlichen Strukturen"); 
+Fluency ("Sprachfluss"); 
+(additionally, pronunciation is mentioned, however this will be left out since it cannot be graded under our current format)
 
-- Knowledge of chosen literature work:
-Plot, Characters, Themes and Motives, historical background, stylistic features
+For grading the linguistic skills, I have decided to take an analytic approach - i.e. the LLM chooses a separate grade for each subskill, and then a weighted mean is calculated from these grades. This is similar to how the final grade is calculated. This approach works because you typically get enough evidence for each subskill, with all of them being fairly assessable independently. 
 
-For grading these two groups of criteria, I have taken two different approaches. For grading the linguistic skills, I have decided to take an analytic approach - i.e. the LLM chooses a separate grade for each subskill, and then a weighted sum is calculated from these grades. This approach works because you typically get enough evidence for each subskill, with all of them being fairly assessable independently. 
-
-For choosing a grade for each subskill, descriptors corresponding to grades 2-6 are provided, with half steps for grades 4-6. These have been adapted from the CEFR – Supplementary Volume (© Council of Europe, 2021) in French. Since CEFR uses reference levels, the following mapping has been used to obtain swiss grade format:
+For choosing a grade for each subskill, descriptors corresponding to grades 2-6 are provided, with half steps for grades 4-6. These have been adapted from the « CECR – Volume complémentaire (© Conseil de l'Europe, 2021) » (from now on referred to as VC). Since CEFR uses reference levels, the following mapping from levels to swiss grade format has been used:
 
 |-----|-----|
 | 6   | C1-2| 
@@ -78,12 +82,16 @@ For choosing a grade for each subskill, descriptors corresponding to grades 2-6 
 | 3   | A2  |
 | 2   | A1  | 
 
-Since B2 seems to be the expected level in the oral matura exam according to my research, mapping B2 to 5 as a "good" performance seemed appropriate. 
 
-The subskills mentioned in 
+For the language skills section, the subskills map to CEFR graded scales in the following way:
 
-Les repères CECR servent de source de formulation, pas d'équivalence officielle.
+Accuracy in regard to word formation and sentence structure - "Correction grammaticale", VC 5.1, p. 138.
 
+
+
+
+- Knowledge of chosen literature work:
+Plot, Characters, Themes and Motives, historical background, stylistic features
 
 
 

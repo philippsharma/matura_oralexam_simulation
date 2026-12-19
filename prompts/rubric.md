@@ -1,8 +1,5 @@
 # Grille d'évaluation – Examen oral de maturité, français (niveau standard)
 
-Base : RFSM 2.4.3.2 (critères de l'examen oral de langue seconde).
-Descripteurs adaptés du CECR – Volume complémentaire (© Conseil de l'Europe, 2021), abrégé ci-dessous « VC ». Les numéros de page renvoient à l'édition française.
-
 > **Convention de relecture :** le texte entre ⟨ ⟩ est une adaptation ou un ajout propre, absent du CECR. Tout le reste est repris (quasi) mot pour mot du descripteur indiqué. Les ⟨ ⟩ seront retirés dans la version finale.
 
 > **[À VALIDER AVEC L'ENSEIGNANT·E]** Les correspondances notes ↔ niveaux CECR, la pondération finale et la règle de « meilleur ajustement » sont des propositions.
@@ -30,16 +27,7 @@ Tu attribues **une note par critère** (3 critères). Tu ne calcules **pas** la 
 
 ## Échelle de notes
 
-| Note | Repère CECR **[À VALIDER]** | Signification |
-|---|---|---|
-| 6 | C1-2 | excellent |
-| 5 | B2   | bon – objectif de la maturité atteint |
-| 4 | B1   | suffisant |
-| 3 | A2   | insuffisant |
-| 2 | A1   | très insuffisant |
-| 1 | –    | aucune performance évaluable |
 
-Les repères CECR servent de source de formulation, pas d'équivalence officielle.
 
 ---
 
