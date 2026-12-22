@@ -22,7 +22,7 @@ more likely:
 - Include advanced level sequence ("erweitertes Niveau" )
 
 less likely:
-- More elaborate grading criteria which goes beyond RFSM, maybe based no CEFR -> probably not. Better to inform grading through work with actual teachers. 
+
 - Fluency evaluation: would need evaluation of voice, not only transcript (approaches: sending audio to different model, timing-based calculations) -> probably not, out of scope
 - Showing language errors during interaction -> in a later stage, not really that useful
 - Highlighting and notes on excerpt in preparation phase -> the excerpt is actually not really the focus in the exam, it's more about connection to the work, high-level ideas etc. So maybe leave out. 
@@ -44,6 +44,7 @@ Exam flow:
 
 (RFSM reference: section 2.4.2.2)
 
+
 - preparation (15 minutes in total): 
 Student is shown excerpt and gets to prepare.
 - Phases 1-4 (15 minutes in total)
@@ -57,20 +58,16 @@ Phase 4: student answers questions about content-related and historical aspects 
 Evaluation:
 
 (RFSM reference: section 2.4.3.2)
-In this section of the RFSM, evaluation criteria are grouped under "linguistic expression" ("sprachlicher Ausdruck"), which I will call "language skills", knowledge about the literary work, and ability to react to unexpected input. For obtaining the final grade, a partial grade is obtained for each criterion group, which are combined in a weighted mean. In the following, each criterion group and its grading approach will be discussed.
+In this section of the RFSM, evaluation criteria are grouped under: "linguistic expression" ("sprachlicher Ausdruck"), which I will call "language skills"; knowledge about the literary work; and ability to react to unexpected input. For obtaining the final grade, a partial grade is obtained for each criterion group, which are combined in a weighted mean. In the following, each criterion group and its grading approach will be discussed.
 
 
 - Language skills:
 This group consists of several subskills, which are:
 
 Accuracy in regard to word formation and sentence structure ("Korrektheit bezüglich Formenbildung und Satzbau"); 
-
 Variety and appropriateness of vocabulary ("Differenziertheit und Angemessenheit des Wortschatzes"); 
-
 Elaborateness  of the linguistic structures used ("Elaboriertheit der verwendeten sprachlichen Strukturen"); 
-
 Fluency ("Sprachfluss"); 
-
 (additionally, pronunciation is mentioned, however this will be left out since it cannot be graded under our current format)
 
 For grading the linguistic skills, I have decided to take an analytic approach - i.e. the LLM chooses a separate grade for each subskill, and then a weighted mean is calculated from these grades. This is similar to how the final grade is calculated. This approach works because you typically get enough evidence for each subskill, with all of them being fairly assessable independently. 
@@ -90,7 +87,8 @@ For choosing a grade for each subskill, descriptors corresponding to grades 2-6 
 For the language skills section, the subskills map to CEFR graded scales in the following way:
 
 Accuracy in regard to word formation and sentence structure - "Correction grammaticale", VC 5.1, p. 138.
-
+Elaborateness of linguistic structures used - "Etendue linguistique générale", VC 5.1. p 136-137
+Variety of vocabulary - « Étendue du vocabulaire », VC 5.1 p. 137 ; VC 5.1 « Maîtrise du vocabulaire », p. 138–139 ;
 
 
 
