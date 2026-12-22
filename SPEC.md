@@ -64,9 +64,13 @@ In this section of the RFSM, evaluation criteria are grouped under "linguistic e
 This group consists of several subskills, which are:
 
 Accuracy in regard to word formation and sentence structure ("Korrektheit bezüglich Formenbildung und Satzbau"); 
+
 Variety and appropriateness of vocabulary ("Differenziertheit und Angemessenheit des Wortschatzes"); 
+
 Elaborateness  of the linguistic structures used ("Elaboriertheit der verwendeten sprachlichen Strukturen"); 
+
 Fluency ("Sprachfluss"); 
+
 (additionally, pronunciation is mentioned, however this will be left out since it cannot be graded under our current format)
 
 For grading the linguistic skills, I have decided to take an analytic approach - i.e. the LLM chooses a separate grade for each subskill, and then a weighted mean is calculated from these grades. This is similar to how the final grade is calculated. This approach works because you typically get enough evidence for each subskill, with all of them being fairly assessable independently. 

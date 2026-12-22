@@ -33,29 +33,25 @@ Tu attribues **une note par critère** (3 critères). Tu ne calcules **pas** la 
 
 # CRITÈRE 1 – EXPRESSION LINGUISTIQUE
 
-*RFSM : Sprachfluss und Aussprache ; Korrektheit der Formenbildung und des Satzbaus ; Differenziertheit und Angemessenheit des Wortschatzes ; Elaboriertheit der Strukturen.*
-
 Évalue chaque sous-point (niveau + preuves), puis attribue **une note** au critère par meilleur ajustement.
 
-### 1a. Correction grammaticale *(Korrektheit Formenbildung und Satzbau)*
-
-Source : VC 5.1 « Correction grammaticale », p. 138.
-
-- **6** – Peut maintenir constamment un haut degré de correction grammaticale ; les erreurs sont rares et difficiles à repérer.
-- **5** – A une bonne maîtrise grammaticale. Des bévues occasionnelles, des erreurs non systématiques et de petites fautes syntaxiques peuvent encore se produire mais elles sont rares et peuvent souvent être corrigées rétrospectivement. Ne fait pas de fautes conduisant à des malentendus.
-- **4** – Communique avec une correction suffisante ; en règle générale, a une bonne maîtrise grammaticale malgré de nettes influences de la langue maternelle. Des erreurs peuvent se produire mais le sens général de ce qu'il(elle) veut exprimer reste clair. ⟨« dans des contextes familiers » omis⟩
+### 1a. Correction grammaticale 
+- **6** – Peut maintenir constamment un haut degré de correction grammaticale. Les erreurs sont rares et difficiles à repérer.
+- **5.5** - A une bonne maîtrise grammaticale. Des bévues occasionnelles, des erreurs non systématiques et de petites fautes syntaxiques peuvent encore se produire mais elles sont rares et peuvent souvent être corrigées rétrospectivement.
+- **5** – A une assez bonne maîtrise grammaticale. Ne fait pas de fautes conduisant à des malentendus. A un bon contrôle des structures utilisés dans un langage simple et de quelques formes grammaticales complex, bien qu'il (elle) ait tendance à utiliser les structures complexes de façon rigide avec quelques inexactitudes.
+- **4.5** – Communique avec une correction suffisante; en règle générale, a une bonne maîtrise grammaticale malgré de nettes influences de la langue maternelle. Des erreurs peuvent se produire mais le sens général de ce qu'il(elle) veut exprimer reste clair. 
+- **4** – Peut se servir avec une correction suffisante d'un répertoire de tournures et d'expressions fréquemment utilisées et associées à des situations plutôt prévisibles.
 - **3** – Peut utiliser des structures simples correctement mais commet encore systématiquement des erreurs élémentaires ⟨(accords, temps, conjugaisons de base)⟩ ; le sens général de ce qu'il(elle) veut dire reste cependant ⟨le plus souvent⟩ clair.
 - **2** – A un contrôle limité de structures syntaxiques et de formes grammaticales simples appartenant à un répertoire mémorisé.
 
-### 1b. Étendue et élaboration des structures *(Elaboriertheit der Strukturen)*
-
-Sources : VC 5.1 « Étendue linguistique générale », p. 136–137 ; VC 5.3 « Cohérence et cohésion », p. 147.
-
-- **6** – Peut utiliser une gamme étendue de structures grammaticales complexes de façon appropriée et avec beaucoup de souplesse. Peut produire un ⟨discours⟩ clair, fluide et bien structuré, démontrant un usage contrôlé de moyens linguistiques de structuration et d'articulation, de connecteurs et d'articulateurs.
-- **5** – Peut s'exprimer clairement et sans donner l'impression d'avoir à restreindre ce qu'il(elle) souhaite dire. Possède une gamme assez étendue de langue pour pouvoir faire des descriptions claires, exprimer des points de vue et développer des arguments en utilisant des phrases complexes ⟨(subordonnées, subjonctif, hypothèses, etc.)⟩. Peut utiliser un nombre limité d'articulateurs pour relier ses énoncés dans un discours clair et cohérent, bien qu'il puisse y avoir quelques « sauts » dans une longue intervention.
-- **4** – Possède une gamme assez étendue de langue pour expliquer les points principaux d'un problème ou d'une idée avec assez de précision et exprimer sa pensée sur des sujets abstraits ou culturels ⟨comme une œuvre littéraire⟩. Peut relier une série d'éléments courts, simples et distincts en une suite linéaire de points qui s'enchaînent. ⟨Les structures restent majoritairement simples.⟩
-- **3** – Peut utiliser des modèles de phrases élémentaires et communiquer à l'aide d'expressions mémorisées, de groupes de quelques mots et d'expressions toutes faites. Peut relier des groupes de mots avec des connecteurs simples tels que « et », « mais » et « parce que ».
-- **2** – Peut utiliser quelques structures élémentaires dans des phrases à une seule clause avec quelques omissions ou simplifications d'éléments. Peut relier des groupes de mots avec des connecteurs élémentaires tels que « et » ou « mais ».
+### 1b. Étendue et élaboration des structures 
+- **6** – Peut utiliser une gamme étendue de structures grammaticales complexes de façon appropriée et avec beaucoup de souplesse. Peut choisir dans un large répertoire de langue pour exprimer sans restriction ce qu'il(elle) veut dire.
+- **5.5** – Peut s'exprimer clairement et sans donner l'impression d'avoir à restreindre ce qu'il(elle) souhaite dire.
+- **5** – Possède une gamme assez étendue de langue pour pouvoir faire des descriptions claires, exprimer des points de vue et développer des arguments en utilisant des phrases complexes.
+- **4.5** – Possède une gamme assez étendue de langue pour expliquer les points principaux d'un problème ou d'une idée avec assez de précision et exprimer sa pensée sur des sujets abstraits ou culturels ⟨comme une œuvre littéraire⟩.
+- **4** – Possède suffisamment de moynes linguistiques pour s'en sortir, et suffisament de vocabulaire pour s'exprimer avec quelques hésitations et prériphrases sur des sujets simples ⟨comme par exemple la famille⟩ mais le vocabulaire limité conduit à des répétitions et parfois même à des difficultés de formulation.
+- **3** – Peut utiliser des modèles de phrases élémentaires et communiquer à l'aide d'expressions mémorisées, de groupes de quelques mots et d'expressions toutes faites. Possède un répertoire limité de courtes expressions mémorisées couvrant les premières nécessités vitales des situations prévisibles ; des pannes fréquentes et des malentendus surviennent dans les situations imprévues.
+- **2** – Peut utiliser quelques structures élémentaires dans des phrases à une seule clause avec quelques omissions ou simplifications d'éléments. 
 
 ### 1c. Vocabulaire : étendue et précision *(Differenziertheit des Wortschatzes)*
 
